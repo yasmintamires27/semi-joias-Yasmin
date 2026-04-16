@@ -283,46 +283,76 @@ let semiJoias = [
     },
     {
         id: 48,
+        nome: "Brincos banhado à ouro 18K",
+        preco: "R$60.00",
+        img: "brinco48.png"
+    },
+    {
+        id: 49,
+        nome: "Brincos banhado à ouro 18K",
+        preco: "R$120.00",
+        img: "brinco49.png"
+    },
+    {
+        id: 50,
+        nome: "Brincos banhado à ouro 18K",
+        preco: "R$95.00",
+        img: "brinco50.png"
+    },
+    {
+        id: 51,
+        nome: "Brincos banhado à ouro 18K",
+        preco: "R$120.00",
+        img: "brinco51.png"
+    },
+    {
+        id: 52,
         nome: "Tornozeleira banhado à ouro 18K",
         preco: "R$130.00",
         img: "tornozeleira.png"
     },
     {
-        id: 49,
+        id: 53,
         nome: "Pulseira banhado à ouro 18K",
         preco: "R$120.00",
         img: "pulseira1.png"
     },
     {
-        id: 50,
+        id: 54,
         nome: "Pulseira banhado à ouro 18K",
         preco: "R$130.00",
         img: "pulseira2.png"
     },
     {
-        id: 51,
+        id: 55,
         nome: "Pulseira de prata 925",
         preco: "R$150.00",
         img: "pulseira3.png"
     },
     {
-        id: 52,
+        id: 56,
         nome: "Pulseira de prata 925",
         preco: "R$130.00",
         img: "pulseira4.png"
     },
     {
-        id: 53,
+        id: 57,
         nome: "Colar banhado à ouro 18K",
         preco: "R$140.00",
         img: "colar1.png"
     },
     {
-        id: 54,
+        id: 58,
         nome: "Colar banhado à ouro 18K",
         preco: "R$160.00",
         img: "colar2.png"
-    }
+    },
+    {
+        id: 59,
+        nome: "Conjunto de colar e brincos de prata 925",
+        preco: "R$260.00",
+        img: "colar3.png"
+    },
 
 ];
 
