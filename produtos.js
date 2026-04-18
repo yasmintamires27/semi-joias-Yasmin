@@ -352,7 +352,7 @@ let semiJoias = [
         nome: "Conjunto de colar e brincos de prata 925",
         preco: "R$260.00",
         img: "colar3.png"
-    },
+    }
 
 ];
 
